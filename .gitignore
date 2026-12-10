@@ -1,0 +1,5 @@
+ghidra_work/
+*.tmp*
+*.log
+*.zip
+G100_V13.bin
